@@ -2,7 +2,7 @@ See [Analysis Types](https://github.com/TonyPhipps/SIEM/wiki/Analysis-Types) for
 
 All IOC/Tactics listed assume there will be some whitelisting required to eliminate false positives unique to any environment.
 
-| Log Source    | Tactic                                                     | Analysis Type               | 
+| Log Source    | IOC/Tactic                                                 | Analysis Type               | 
 |---------------|------------------------------------------------------------|-----------------------------| 
 | DNS           | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
 | DNS           | Abnormal frequency of DNS queries                          | Threshold Alert             | 
