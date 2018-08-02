@@ -26,17 +26,17 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | HTTP          | Abnormal URL Request Length                                | Aggregate Count             | 
 | HTTP          | Abnormal useragent length                                  | Aggregate Count             | 
 | HTTP          | HTTP over port 443 (https request with a /)                | Aggregate Count             | 
-| HTTP          | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
-| HTTP          | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
-| HTTP          | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
-| HTTP          | Abnormal Expired Certificates                              | Aggregate Count             | 
-| HTTP          | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
-| HTTP          | Certificates with invalid country codes / states           | Aggregate Count             | 
 | HTTP          | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
 | HTTP          | Uncommon Web Site Use – sites not in top 1 million list(s) | Aggregate Count             | 
 | HTTP          | Newly-Registered Domains                                   | Aggregate Count             | 
 | HTTP          | X-Forwarded-For contains a non-trusted proxy address       | Basic Alert                 | 
 | HTTP          | Abnormal HTTP Method counts per system in a time period    | Threshold Alert             | 
+| HTTPS         | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
+| HTTPS         | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
+| HTTPS         | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
+| HTTPS         | Abnormal Expired Certificates                              | Aggregate Count             | 
+| HTTPS         | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
+| HTTPS         | Certificates with invalid country codes / states           | Aggregate Count             | 
 | SMTP          | Abnormal amount of outbound email                          | Threshold Alert             | 
 | SMTP          | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
 | SMTP          | SMTP from non-company mail servers                         | Basic Alert                 | 
@@ -48,7 +48,6 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Windows       | Clearing of Event Logs (1102)                              | Basic Alert                 | 
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
 | Windows       | Brute Force Attempts (4625)                                | Threshold Alert             | 
-
 
 
 
