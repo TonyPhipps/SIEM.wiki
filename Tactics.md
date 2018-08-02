@@ -24,6 +24,18 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | EndPoint Data | Trusted Certificate Authorities on endpoints               | Aggregate Count             | 
 | Firewall      | DNS Tunneling over port 53                                 | Basic Alert                 | 
 | Firewall      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
+| IDS           | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
+| IDS           | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
+| IDS           | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
+| IDS           | Abnormal Expired Certificates                              | Aggregate Count             | 
+| IDS           | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
+| IDS           | Certificates with invalid country codes / states           | Aggregate Count             | 
+| NG Firewall   | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
+| NG Firewall   | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
+| NG Firewall   | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
+| NG Firewall   | Abnormal Expired Certificates                              | Aggregate Count             | 
+| NG Firewall   | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
+| NG Firewall   | Certificates with invalid country codes / states           | Aggregate Count             | 
 | Web-HTTP      | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
 | Web-HTTP      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
 | Web-HTTP      | Web requests not originating from company proxy            | Basic Alert                 | 
@@ -39,14 +51,9 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Web-HTTP      | Newly-Registered Domains                                   | Aggregate Count             | 
 | Web-HTTP      | X-Forwarded-For contains a non-trusted proxy address       | Basic Alert                 | 
 | Web-HTTP      | Abnormal HTTP Method counts per system in a time period    | Threshold Alert             | 
-| Web-HTTPS     | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
-| Web-HTTPS     | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
-| Web-HTTPS     | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
-| Web-HTTPS     | Abnormal Expired Certificates                              | Aggregate Count             | 
-| Web-HTTPS     | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
-| Web-HTTPS     | Certificates with invalid country codes / states           | Aggregate Count             | 
 | Windows       | Clearing of Event Logs (1102)                              | Basic Alert                 | 
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
 | Windows       | Brute Force Attempts (4625)                                | Threshold Alert             | 
+
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
