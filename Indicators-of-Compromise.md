@@ -1,5 +1,7 @@
 See [Analysis Types](https://github.com/TonyPhipps/SIEM/wiki/Analysis-Types) for further explanation.
 
+All IOC/Tactics listed assume there will be some whitelisting required to eliminate false positives unique to any environment.
+
 | Log Source    | IOC                                                        | Analysis Type               | 
 |---------------|------------------------------------------------------------|-----------------------------| 
 | Windows       | Clearing of Event Logs (1102)                              | Basic Alert                 | 
