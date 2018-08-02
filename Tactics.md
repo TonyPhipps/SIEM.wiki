@@ -30,12 +30,14 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | IDS           | Abnormal Expired Certificates                              | Aggregate Count             | 
 | IDS           | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
 | IDS           | Certificates with invalid country codes / states           | Aggregate Count             | 
+| IDS           | Certificates with abnormal Common Name fields              | Aggregate Count             | 
 | NG Firewall   | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
 | NG Firewall   | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
 | NG Firewall   | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
 | NG Firewall   | Abnormal Expired Certificates                              | Aggregate Count             | 
 | NG Firewall   | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
 | NG Firewall   | Certificates with invalid country codes / states           | Aggregate Count             | 
+| NG Firewall   | Certificates with abnormal Common Name fields              | Aggregate Count             | 
 | Web-HTTP      | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
 | Web-HTTP      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
 | Web-HTTP      | Web requests not originating from company proxy            | Basic Alert                 | 
