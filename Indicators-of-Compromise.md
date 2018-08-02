@@ -37,3 +37,5 @@
 | DNS           | TXT type with high entropy (RCODE:16)                        | Basic Alert                 | Response Code, Response Content | 
 | DNS           | Successful resolution for “WPAD”                             | Basic Alert                 | Response Content                | 
 | DNS           | Domain Generating Algorithm (DGA) Use                        | Shannon Entropy Score Alert | Query                           | 
+
+_Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
