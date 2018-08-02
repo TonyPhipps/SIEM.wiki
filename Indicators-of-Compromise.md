@@ -1,3 +1,5 @@
+See [Analysis Types](https://github.com/TonyPhipps/SIEM/wiki/Analysis-Types) for further explanation.
+
 |               |                                                              |                             | 
 |---------------|--------------------------------------------------------------|-----------------------------| 
 | Log Source    | IOC                                                          | Analysis Type               | 
