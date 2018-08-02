@@ -16,39 +16,37 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | EndPoint Data | Trusted Certificate Authorities on endpoints               | Aggregate Count             | 
 | Firewall      | DNS Tunneling over port 53                                 | Basic Alert                 | 
 | Firewall      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
-| HTTP          | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
-| HTTP          | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
-| HTTP          | Web requests not originating from company proxy            | Basic Alert                 | 
-| HTTP          | Web domains accessed rolling whitelist                     | Rolling Whitelist Alert     | 
-| HTTP          | Abnormal frequency of blocked web requests                 | Threshold Alert             | 
-| HTTP          | Abnormal ratio of HTTP GET/POST                            | Aggregate Count             | 
-| HTTP          | Web request unknown user agents                            | Basic Alert                 | 
-| HTTP          | Abnormal URL Request Length                                | Aggregate Count             | 
-| HTTP          | Abnormal useragent length                                  | Aggregate Count             | 
-| HTTP          | HTTP over port 443 (https request with a /)                | Aggregate Count             | 
-| HTTP          | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
-| HTTP          | Uncommon Web Site Use – sites not in top 1 million list(s) | Aggregate Count             | 
-| HTTP          | Newly-Registered Domains                                   | Aggregate Count             | 
-| HTTP          | X-Forwarded-For contains a non-trusted proxy address       | Basic Alert                 | 
-| HTTP          | Abnormal HTTP Method counts per system in a time period    | Threshold Alert             | 
-| HTTPS         | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
-| HTTPS         | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
-| HTTPS         | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
-| HTTPS         | Abnormal Expired Certificates                              | Aggregate Count             | 
-| HTTPS         | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
-| HTTPS         | Certificates with invalid country codes / states           | Aggregate Count             | 
-| SMTP          | Abnormal amount of outbound email                          | Threshold Alert             | 
-| SMTP          | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
-| SMTP          | SMTP from non-company mail servers                         | Basic Alert                 | 
-| SMTP          | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
-| SMTP          | Inbound emails using internal email addresses              | Basic Alert                 | 
-| SMTP          | Outbound emails using external email addresses             | Basic Alert                 | 
-| SMTP          | Abnormal SMTP useragents                                   | Rolling Whitelist Alert     | 
-| SMTP          | Newly-Registered Domains                                   | Aggregate Count             | 
+| Web-HTTP      | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
+| Web-HTTP      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
+| Web-HTTP      | Web requests not originating from company proxy            | Basic Alert                 | 
+| Web-HTTP      | Web domains accessed rolling whitelist                     | Rolling Whitelist Alert     | 
+| Web-HTTP      | Abnormal frequency of blocked web requests                 | Threshold Alert             | 
+| Web-HTTP      | Abnormal ratio of HTTP GET/POST                            | Aggregate Count             | 
+| Web-HTTP      | Web request unknown user agents                            | Basic Alert                 | 
+| Web-HTTP      | Abnormal URL Request Length                                | Aggregate Count             | 
+| Web-HTTP      | Abnormal useragent length                                  | Aggregate Count             | 
+| Web-HTTP      | HTTP over port 443 (https request with a /)                | Aggregate Count             | 
+| Web-HTTP      | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
+| Web-HTTP      | Uncommon Web Site Use – sites not in top 1 million list(s) | Aggregate Count             | 
+| Web-HTTP      | Newly-Registered Domains                                   | Aggregate Count             | 
+| Web-HTTP      | X-Forwarded-For contains a non-trusted proxy address       | Basic Alert                 | 
+| Web-HTTP      | Abnormal HTTP Method counts per system in a time period    | Threshold Alert             | 
+| Web-HTTPS     | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
+| Web-HTTPS     | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
+| Web-HTTPS     | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
+| Web-HTTPS     | Abnormal Expired Certificates                              | Aggregate Count             | 
+| Web-HTTPS     | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
+| Web-HTTPS     | Certificates with invalid country codes / states           | Aggregate Count             | 
+| Emal          | Abnormal amount of outbound email                          | Threshold Alert             | 
+| Emal          | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
+| Emal          | SMTP from non-company mail servers                         | Basic Alert                 | 
+| Emal          | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
+| Emal          | Inbound emails using internal email addresses              | Basic Alert                 | 
+| Emal          | Outbound emails using external email addresses             | Basic Alert                 | 
+| Emal          | Abnormal SMTP useragents                                   | Rolling Whitelist Alert     | 
+| Emal          | Newly-Registered Domains                                   | Aggregate Count             | 
 | Windows       | Clearing of Event Logs (1102)                              | Basic Alert                 | 
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
 | Windows       | Brute Force Attempts (4625)                                | Threshold Alert             | 
-
-
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
