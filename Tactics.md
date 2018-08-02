@@ -13,6 +13,14 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | DNS           | Successful DNS resolution for “WPAD” domain                | Basic Alert                 | 
 | DNS           | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
 | DNS           | Newly-Registered Domains                                   | Aggregate Count             | 
+| Email         | Abnormal amount of outbound email                          | Threshold Alert             | 
+| Email         | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
+| Email         | SMTP from non-company mail servers                         | Basic Alert                 | 
+| Email         | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
+| Email         | Inbound emails using internal email addresses              | Basic Alert                 | 
+| Email         | Outbound emails using external email addresses             | Basic Alert                 | 
+| Email         | Abnormal SMTP useragents                                   | Rolling Whitelist Alert     | 
+| Email         | Newly-Registered Domains                                   | Aggregate Count             | 
 | EndPoint Data | Trusted Certificate Authorities on endpoints               | Aggregate Count             | 
 | Firewall      | DNS Tunneling over port 53                                 | Basic Alert                 | 
 | Firewall      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
@@ -37,14 +45,6 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Web-HTTPS     | Abnormal Expired Certificates                              | Aggregate Count             | 
 | Web-HTTPS     | Abnormal certificates validity length (5y+)                | Aggregate Count             | 
 | Web-HTTPS     | Certificates with invalid country codes / states           | Aggregate Count             | 
-| Emal          | Abnormal amount of outbound email                          | Threshold Alert             | 
-| Emal          | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
-| Emal          | SMTP from non-company mail servers                         | Basic Alert                 | 
-| Emal          | Domain Generating Algorithm (DGA) Use                      | Shannon Entropy Score Alert | 
-| Emal          | Inbound emails using internal email addresses              | Basic Alert                 | 
-| Emal          | Outbound emails using external email addresses             | Basic Alert                 | 
-| Emal          | Abnormal SMTP useragents                                   | Rolling Whitelist Alert     | 
-| Emal          | Newly-Registered Domains                                   | Aggregate Count             | 
 | Windows       | Clearing of Event Logs (1102)                              | Basic Alert                 | 
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
 | Windows       | Brute Force Attempts (4625)                                | Threshold Alert             | 
