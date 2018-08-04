@@ -1,5 +1,5 @@
 ### Aggregate Count
-Number of times a value or set of values has occurred, usually in a table or bar chart.
+AKA Stack Count, Long Tail Analysis. Number of times a value or set of values has occurred, usually in a table or bar chart.
 
 ### Basic Alert
 A alert is generated for each instance. Grouping multiple alerts occurring in a short time frame is usually a good idea.
