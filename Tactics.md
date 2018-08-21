@@ -32,6 +32,9 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Firewall      | NTP requests to non-company servers                        | Basic Alert                 | 
 | Firewall      | OS update requests to non-company servers                  | Basic Alert                 | 
 | Firewall      | Web requests directly to IP Address (versus domain names)  | Aggregate Count             | 
+| Flow          | Abnormal upload/download ratio                             | Threshold Alert             | 
+| Flow          | Long-running sessions                                      | Threshold Alert             | 
+| Flow          | Top number of sessions                                     | Aggregate Count             | 
 | Host IDS      | Newly-observed alerts                                      | Rolling Whitelist Alert     | 
 | IDS           | Abnormal Expired Certificates                              | Aggregate Count             | 
 | IDS           | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
@@ -47,9 +50,6 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | NG Firewall   | Certificates with abnormal Common Name fields              | Aggregate Count             | 
 | NG Firewall   | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
 | NG Firewall   | Certificates with invalid country codes / states           | Aggregate Count             | 
-| Netflow       | Abnormal upload/download ratio                             | Threshold Alert             | 
-| Netflow       | Long-running sessions                                      | Threshold Alert             | 
-| Netflow       | Top number of sessions                                     | Aggregate Count             | 
 | Network IDS   | Newly-observed alerts                                      | Rolling Whitelist Alert     | 
 | Sysmon        | Newly-observed executables (1)                             | Rolling Whitelist Alert     | 
 | Sysmon        | Newly-observed network connections (3)                     | Rolling Whitelist Alert     | 
@@ -75,8 +75,6 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
 | Windows       | Newly observed executable (4688)                           | Rolling Whitelist Alert     | 
 | Windows       | Non-default PowerShell module use                          | Whitelist Alert             | 
-
-
 
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
