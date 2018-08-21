@@ -2,7 +2,7 @@ See [Analysis Types](https://github.com/TonyPhipps/SIEM/wiki/Analysis-Types) for
 
 All IOC/Tactics listed assume there will be some whitelisting required to eliminate false positives unique to any environment.
 
-| EndPoint Data | Trusted Certificate Authorities on endpoints               | Aggregate Count             | 
+| Log Source    | IOC/Tactic                                                 | Analysis Type               | 
 |---------------|------------------------------------------------------------|-----------------------------| 
 | DHCP          | Systems with abnormal naming conventions                   | Basic Alert                 | 
 | DNS           | Abnormal frequency of DNS queries                          | Threshold Alert             | 
@@ -24,6 +24,7 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Email         | Outbound emails using external email addresses             | Basic Alert                 | 
 | Email         | SMTP from non-company mail servers                         | Basic Alert                 | 
 | Email         | Typosquatting Company Domains                              | Levenshtein Score Alert     | 
+| EndPoint Data | Trusted Certificate Authorities on endpoints               | Aggregate Count             | 
 | Firewall      | Abnormal traffic from printers to servers/workstations     | Aggregate Count             | 
 | Firewall      | Abnormal traffic from servers to workstations              | Aggregate Count             | 
 | Firewall      | DNS (port 53) requests to non-company IP address           | Basic Alert                 | 
@@ -38,7 +39,6 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | IDS           | Certificates with abnormal Common Name fields              | Aggregate Count             | 
 | IDS           | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
 | IDS           | Certificates with invalid country codes / states           | Aggregate Count             | 
-| Log Source    | IOC/Tactic                                                 | Analysis Type               | 
 | NG Firewall   | Abnormal Expired Certificates                              | Aggregate Count             | 
 | NG Firewall   | Abnormal Self-Signed Certificates                          | Aggregate Count             | 
 | NG Firewall   | Abnormal certificate algorithms/sizes                      | Aggregate Count             | 
@@ -65,8 +65,6 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Windows       | Brute Force Attempts (4625)                                | Threshold Alert             | 
 | Windows       | Clearing of Event Logs (1102)                              | Basic Alert                 | 
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
-
-
 
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
