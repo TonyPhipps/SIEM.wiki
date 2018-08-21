@@ -48,6 +48,8 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | NG Firewall   | Certificates with blank fields that are commonly filled    | Aggregate Count             | 
 | NG Firewall   | Certificates with invalid country codes / states           | Aggregate Count             | 
 | Netflow       | Abnormal upload/download ratio                             | Threshold Alert             | 
+| Netflow       | Long-running sessions                                      | Threshold Alert             | 
+| Netflow       | Top number of sessions                                     | Aggregate Count             | 
 | Network IDS   | Newly-observed alerts                                      | Rolling Whitelist Alert     | 
 | Sysmon        | Newly-observed executables (1)                             | Rolling Whitelist Alert     | 
 | Sysmon        | Newly-observed network connections (3)                     | Rolling Whitelist Alert     | 
@@ -73,6 +75,7 @@ All IOC/Tactics listed assume there will be some whitelisting required to elimin
 | Windows       | New Service Creation (7045)                                | Rolling Whitelist Alert     | 
 | Windows       | Newly observed executable (4688)                           | Rolling Whitelist Alert     | 
 | Windows       | Non-default PowerShell module use                          | Whitelist Alert             | 
+
 
 
 
