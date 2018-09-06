@@ -1,8 +1,11 @@
 ### Aggregate Count
 AKA Stack Count, Long Tail Analysis. Number of times a value or set of values has occurred, usually in a table or bar chart.
 
-### Basic Alert
-A alert is generated for each instance. Grouping multiple alerts occurring in a short time frame is usually a good idea.
+### Blacklist Alert
+A alert is generated for each instance. Grouping multiple alerts occurring in a short time frame is usually a good idea. Blacklists can have a list of exceptions.
+
+### Whitelist Alert
+Compare incoming values against a list of known-good entries. If no match is found, fire an alert.
 
 ### [Levenshtein Score](https://en.wikipedia.org/wiki/Levenshtein_distance) Alert
 (AKA Edit Distance) A score representing how similar two strings are. In the SIEM, consider this for domain typo-squatting, naming files similarly to recognizable files, sending email from a closely-named, fake user, etc.
