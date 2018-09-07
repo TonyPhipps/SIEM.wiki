@@ -9,10 +9,11 @@ SIEM Content Creation
 | [Email](https://github.com/TonyPhipps/SIEM/wiki/Email) | [Web Proxy](https://github.com/TonyPhipps/SIEM/wiki/Web-Proxy)     | [Flow](https://github.com/TonyPhipps/SIEM/wiki/Flow)                        | [Virus Scan](https://github.com/TonyPhipps/SIEM/wiki/VirusScan) | 
 
 SIEM Data Enrichment
-- GeoIP Databases
+- GeoIP/ASN Database Lookup
 - Levenshtein Distance
 - Shannon Entropy Scores
 - String Lengths
 - Certificate Parsing
+- Top 1 Million Domains
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
