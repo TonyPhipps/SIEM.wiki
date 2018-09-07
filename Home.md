@@ -15,5 +15,6 @@ SIEM Data Enrichment
 - String Lengths
 - Certificate Parsing
 - Top 1 Million Domains
+- WHOIS Caching
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
