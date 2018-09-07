@@ -1,6 +1,4 @@
-Welcome to the SIEM wiki!
-
-SIEM Content Creation
+## SIEM Content Creation
 
 |                                                        |                                                                    |                                                                             |                                                                 | 
 |--------------------------------------------------------|--------------------------------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------| 
@@ -8,9 +6,9 @@ SIEM Content Creation
 | [DNS](/TonyPhipps/SIEM/wiki/DNS)     | [Host IDS](/TonyPhipps/SIEM/wiki/Host-IDS)       | [Layer 7 Firewall](/TonyPhipps/SIEM/wiki/Layer7-Firewall) | [Sysmon](/TonyPhipps/SIEM/wiki/Sysmon)        | 
 | [Email](/TonyPhipps/SIEM/wiki/Email) | [Web Proxy](/TonyPhipps/SIEM/wiki/Web-Proxy)     | [Flow](/TonyPhipps/SIEM/wiki/Flow)                        | [Virus Scan](/TonyPhipps/SIEM/wiki/VirusScan) | 
 
-[SIEM Analysis Types](/TonyPhipps/SIEM/wiki/Analysis-Types)
+## [SIEM Analysis Types](/TonyPhipps/SIEM/wiki/Analysis-Types)
 
-SIEM Data Enrichment
+## SIEM Data Enrichment
 - GeoIP/ASN Database Lookup
 - Levenshtein Distance
 - Shannon Entropy Scores
