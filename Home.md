@@ -16,5 +16,7 @@
 - Certificate Parsing
 - Top 1 Million Domains
 - WHOIS Caching
+- DNS Lookup
+- Reverse-DNS Lookup
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
