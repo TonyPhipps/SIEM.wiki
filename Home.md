@@ -9,14 +9,14 @@
 ## [SIEM Analysis Types](/TonyPhipps/SIEM/wiki/Analysis-Types)
 
 ## SIEM Data Enrichment
-- GeoIP/ASN Database Lookup
+- GeoIP/ASN Lookup
 - Levenshtein Distance
 - Shannon Entropy Scores
 - String Lengths
-- Certificate Parsing
 - Top 1 Million Domains
 - WHOIS Caching
 - DNS Lookup
 - Reverse-DNS Lookup
+- Certificate Parsing
 
 _Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
