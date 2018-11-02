@@ -45,10 +45,11 @@ Notable Event Log EventID's for Incident Response, Threat Hunting, Forensics, et
 | 4756    | A member was added to a security-enabled universal group.                                                                                 | 
 | 4764    | A group’s type was changed.                                                                                                               | 
 | 4767    | A user account was unlocked.                                                                                                              | 
+| 4776    | The domain controller attempted to validate the credentials for an account.                                                               | 
 | 4778    | A session was reconnected to a Window Station.                                                                                            | 
 | 4779    | A session was disconnected from a Window Station.                                                                                         | 
 | 4780    | The ACL was set on accounts which are members of administrators groups.                                                                   | 
-| 4794    | An attempt was made to set the Directory Services Restore Modeadministrator password.                                                     | 
+| 4794    | An attempt was made to set the Directory Services Restore Mode administrator password.                                                    | 
 | 4816    | RPC detected an integrity violation while decrypting an incoming message.                                                                 | 
 | 4865    | A trusted forest information entry was added.                                                                                             | 
 | 4866    | A trusted forest information entry was removed.                                                                                           | 
