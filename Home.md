@@ -2,7 +2,7 @@
 
 ## Source-Specific Use Cases
 
-| Endpoint Log Use Cases                        | Network Log Use Cases                            | Dual-Homed Use Cases                                      |
+| Endpoint Log-Based                            | Network Log-Based                                | Dual-Homed                                                |
 | --------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------- |
 | [Virus Scan](/TonyPhipps/SIEM/wiki/VirusScan) | [Network IDS](/TonyPhipps/SIEM/wiki/Network-IDS) | [Email](/TonyPhipps/SIEM/wiki/Email)                      |
 | [Windows](/TonyPhipps/SIEM/wiki/Windows)      | [Flow](/TonyPhipps/SIEM/wiki/Flow)               | [DHCP](/TonyPhipps/SIEM/wiki/DHCP)                        |
