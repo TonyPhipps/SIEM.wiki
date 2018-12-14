@@ -1,5 +1,4 @@
-# Generic Use Cases
-These basic use cases should be detectable by any SIEM, provided the correct logs are being collected. Assume each represents a known-bad or anomalous instance of the action described.
+These basic use cases should be detectable by any SIEM, provided the correct logs are being collected.
 
 ## Endpoint
 - A file with a non-executable extension is executed
