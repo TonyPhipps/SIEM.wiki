@@ -1,12 +1,20 @@
-## SIEM Content Creation
+## [Generic Use Cases](TonyPhipps/SIEM/wiki/Generic-Use-Cases)
 
-|                                                        |                                                                    |                                                                             |                                                                 | 
-|--------------------------------------------------------|--------------------------------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------| 
-| [DHCP](/TonyPhipps/SIEM/wiki/DHCP)   | [Network IDS](/TonyPhipps/SIEM/wiki/Network-IDS) | [Layer 3 Firewall](/TonyPhipps/SIEM/wiki/Layer3-Firewall) | [Windows](/TonyPhipps/SIEM/wiki/Windows)      | 
-| [DNS](/TonyPhipps/SIEM/wiki/DNS)     | [Host IDS](/TonyPhipps/SIEM/wiki/Host-IDS)       | [Layer 7 Firewall](/TonyPhipps/SIEM/wiki/Layer7-Firewall) | [Sysmon](/TonyPhipps/SIEM/wiki/Sysmon)        | 
-| [Email](/TonyPhipps/SIEM/wiki/Email) | [Web Proxy](/TonyPhipps/SIEM/wiki/Web-Proxy)     | [Flow](/TonyPhipps/SIEM/wiki/Flow)                        | [Virus Scan](/TonyPhipps/SIEM/wiki/VirusScan) | 
+## SIEM Use Cases
 
-## [SIEM Analysis Types](/TonyPhipps/SIEM/wiki/Analysis-Types)
+| Endpoint Log Use Cases                        | Network Log Use Cases                            | Dual-Homed Use Cases                                      |
+| --------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------- |
+| [Virus Scan](/TonyPhipps/SIEM/wiki/VirusScan) | [Network IDS](/TonyPhipps/SIEM/wiki/Network-IDS) | [Email](/TonyPhipps/SIEM/wiki/Email)                      |
+| [Windows](/TonyPhipps/SIEM/wiki/Windows)      | [Flow](/TonyPhipps/SIEM/wiki/Flow)               | [DHCP](/TonyPhipps/SIEM/wiki/DHCP)                        |
+| [Sysmon](/TonyPhipps/SIEM/wiki/Sysmon)        |                                                  | [DNS](/TonyPhipps/SIEM/wiki/DNS)                          |
+| [Host IDS](/TonyPhipps/SIEM/wiki/Host-IDS)    |                                                  | [Layer 3 Firewall](/TonyPhipps/SIEM/wiki/Layer3-Firewall) |
+| [Web Proxy](/TonyPhipps/SIEM/wiki/Web-Proxy)  |                                                  | [Layer 7 Firewall](/TonyPhipps/SIEM/wiki/Layer7-Firewall) |
+|                                               |                                                  |                                                           |
+
+
+## [SIEM Alerting Techniques](/TonyPhipps/SIEM/wiki/Alerting-Techniques)
+
+
 
 ## SIEM Data Enrichment
 - GeoIP/ASN Lookup
@@ -18,5 +26,3 @@
 - DNS Lookup
 - Reverse-DNS Lookup
 - Certificate Parsing
-
-_Special thanks to [DonatStudios.com](https://donatstudios.com/CsvToMarkdownTable) for their CsvToMarkdownTable tool._
