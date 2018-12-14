@@ -1,3 +1,5 @@
+# SIEM Tactics, Techiques, and Procedures
+
 ## [Generic Use Cases](/TonyPhipps/SIEM/wiki/Generic-Use-Cases)
 
 ## Source-Specific Use Cases
@@ -12,9 +14,9 @@
 
 _Note: Assume that every use cases will require some tuning to eliminate false positives unique to the operating environment._
 
-## [SIEM Alerting Techniques](/TonyPhipps/SIEM/wiki/Detection-Techniques)
+## [Detection Techniques](/TonyPhipps/SIEM/wiki/Detection-Techniques)
 
-## SIEM Data Enrichment
+## Data Enrichment
 - GeoIP/ASN Lookup
 - Levenshtein Distance
 - Shannon Entropy Scores
