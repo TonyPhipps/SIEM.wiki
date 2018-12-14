@@ -41,18 +41,19 @@ These basic use cases should be detectable by any SIEM, provided the correct log
 ## Correlation
 - A system reports more than X anomaly-style alerts in Y time frame
 - A system alerts on more than X known-bad-style alerts in Y time frame
-- A single user account suprasses X failed or successful logon attempts in Y time frame
-- A single endpoint surpasses X DNS requests in Y time frame
+- An account suprasses X failed or successful logon attempts in Y time frame
+- A system surpasses X DNS requests in Y time frame
 - A system with an unrecognized naming convention is observed
 - A user with an unrecognized naming convention is observed
 - Traffic to domains not in a Top-Million list is observed
 - Specific firewall blocks are triggered
 - A firewall blocks more than X packets to/from a single system in Y time frame
-- A user account authenticates to more than X systems in Y time frame
+- An account authenticates to more than X systems in Y time frame
 - A non-workstation endpoint initiates a TCP handshake
 - A system receives/sents UDP packets to more than X IPs in Y time frame
 - A new port/protocol is observed in use
-- An endpoint surpasses X TCP connections in Y time frame
-- A user accesses more than X file shares in Y time frame
-- An endpoint surpasses X currently active TCP sessions
-- 
+- A system surpasses X TCP connections in Y time frame
+- An account accesses more than X file shares in Y time frame
+- A system surpasses X currently active TCP sessions
+- An account makes authentication attempts during abnormal hours of the day
+- A system makes network connections during abnormal hours of the day
