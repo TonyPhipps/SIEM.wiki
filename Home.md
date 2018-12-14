@@ -1,6 +1,6 @@
 ## [Generic Use Cases](/TonyPhipps/SIEM/wiki/Generic-Use-Cases)
 
-## SIEM Use Cases
+## Source-Specific Use Cases
 
 | Endpoint Log Use Cases                        | Network Log Use Cases                            | Dual-Homed Use Cases                                      |
 | --------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------- |
