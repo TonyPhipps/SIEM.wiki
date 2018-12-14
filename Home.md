@@ -9,12 +9,10 @@
 | [Sysmon](/TonyPhipps/SIEM/wiki/Sysmon)        |                                                  | [DNS](/TonyPhipps/SIEM/wiki/DNS)                          |
 | [Host IDS](/TonyPhipps/SIEM/wiki/Host-IDS)    |                                                  | [Layer 3 Firewall](/TonyPhipps/SIEM/wiki/Layer3-Firewall) |
 | [Web Proxy](/TonyPhipps/SIEM/wiki/Web-Proxy)  |                                                  | [Layer 7 Firewall](/TonyPhipps/SIEM/wiki/Layer7-Firewall) |
-|                                               |                                                  |                                                           |
 
+_Note: Assume that every use cases will require some tuning to eliminate false positives unique to the operating environment._
 
 ## [SIEM Alerting Techniques](/TonyPhipps/SIEM/wiki/Alerting-Techniques)
-
-
 
 ## SIEM Data Enrichment
 - GeoIP/ASN Lookup

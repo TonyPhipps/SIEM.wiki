@@ -1,7 +1,5 @@
-See [Analysis Types](https://github.com/TonyPhipps/SIEM/wiki/Analysis-Types) for further explanation.
 
-All IOC/Tactics listed assume there will be some whitelisting required to eliminate false positives unique to any environment.
 
-| Description                              | Type        | Notes | 
-|------------------------------------------|-------------|-------| 
-| Systems with abnormal naming conventions | Basic Alert |       | 
+| Description                              | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| ---------------------------------------- | ------------------------------------------------------ | ----- |
+| Systems with abnormal naming conventions | Basic Alert                                            |       |
