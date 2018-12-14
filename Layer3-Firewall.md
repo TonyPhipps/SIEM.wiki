@@ -1,4 +1,4 @@
-| Description                                               | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes          |
+| Description                                               | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes          |
 | --------------------------------------------------------- | ------------------------------------------------------ | -------------- |
 | Abnormal traffic from printers to servers/workstations    | Aggregate Count                                        |                |
 | Abnormal traffic from servers to workstations             | Aggregate Count                                        |                |

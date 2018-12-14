@@ -1,4 +1,4 @@
-| Description                                             | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| Description                                             | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
 | ------------------------------------------------------- | ------------------------------------------------------ | ----- |
 | Abnormal Expired Certificates                           | Aggregate Count                                        |       |
 | Abnormal Self-Signed Certificates                       | Aggregate Count                                        |       |

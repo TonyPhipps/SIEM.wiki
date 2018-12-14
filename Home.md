@@ -12,7 +12,7 @@
 
 _Note: Assume that every use cases will require some tuning to eliminate false positives unique to the operating environment._
 
-## [SIEM Alerting Techniques](/TonyPhipps/SIEM/wiki/Alerting-Techniques)
+## [SIEM Alerting Techniques](/TonyPhipps/SIEM/wiki/Detection-Techniques)
 
 ## SIEM Data Enrichment
 - GeoIP/ASN Lookup

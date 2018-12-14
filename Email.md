@@ -1,8 +1,8 @@
-| Description                                    | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes                                     |
+| Description                                    | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes                                     |
 | ---------------------------------------------- | ------------------------------------------------------ | ----------------------------------------- |
 | Abnormal SMTP useragents                       | Blacklist Alert                                        |                                           |
 | Abnormal amount of outbound email              | Threshold Alert                                        |                                           |
-| Domain Generating Algorithm (DGA) Use          | Shannon Entropy Score Alert                            | Requries Entropy Enrichment               |
+| Domain Generating Algorithm (DGA) Use          | Shannon Entropy Score Alert                            | Requires Entropy Enrichment               |
 | Inbound emails using internal email addresses  | Blacklist Alert                                        |                                           |
 | Newly-Registered Domains                       | Aggregate Count                                        | Requires WHOIS Enrichment                 |
 | Outbound emails using external email addresses | Basic Alert                                            |                                           |

@@ -1,6 +1,6 @@
 ## Logs
 
-| Description                              | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| Description                              | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
 | ---------------------------------------- | ------------------------------------------------------ | ----- |
 | Brute Force Attempts (4625)              | Threshold Alert                                        |       |
 | Clearing of Event Logs (1102)            | Blacklist Alert                                        |       |
@@ -10,6 +10,6 @@
 
 ## Data Collection
 
-| Description                                  | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| Description                                  | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
 | -------------------------------------------- | ------------------------------------------------------ | ----- |
 | Trusted Certificate Authorities on endpoints | Aggregate Count                                        |       |

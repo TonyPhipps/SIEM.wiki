@@ -1,4 +1,4 @@
-| Description                                             | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| Description                                             | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
 | ------------------------------------------------------- | ------------------------------------------------------ | ----- |
 | Network IDS                                             | Newly-observed alerts                                  |       |
 | Abnormal Expired Certificates                           | Aggregate Count                                        |       |

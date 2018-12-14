@@ -1,4 +1,4 @@
-| Description                                        | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| Description                                        | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
 | -------------------------------------------------- | ------------------------------------------------------ | ----- |
 | Abnormal frequency of DNS queries                  | Threshold Alert                                        |       |
 | Abnormal frequency of DNS query failures (RCODE:3) | Threshold Alert                                        |       |

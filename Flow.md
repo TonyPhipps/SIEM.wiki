@@ -1,6 +1,6 @@
 
 
-| Description                    | [Technique](/TonyPhipps/SIEM/wiki/Alerting-Techniques) | Notes |
+| Description                    | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
 | ------------------------------ | ------------------------------------------------------ | ----- |
 | Abnormal upload/download ratio | Threshold Alert                                        |       |
 | Long-running sessions          | Threshold Alert                                        |       |
