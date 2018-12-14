@@ -1,4 +1,4 @@
-## [Generic Use Cases](TonyPhipps/SIEM/wiki/Generic-Use-Cases)
+## [Generic Use Cases](/TonyPhipps/SIEM/wiki/Generic-Use-Cases)
 
 ## SIEM Use Cases
 
