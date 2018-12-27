@@ -9,9 +9,14 @@
 | Non-default PowerShell module use (4103)                 | Whitelist Alert                                         |       |
 | Anomalous User Interactive Logon (4624, IDs 2,10)        | Rolling Alert                                           |       |
 | Anomalous Member Added to Admin Group (4728, 4732, 4756) | Blacklist Alert                                         |       |
+| Anomalous Install via Microsoft Windows Installer (1040) | Rolling Whitelist Alert                                 |       |
 
-## Data Collection
 
-| Description                                  | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
-| -------------------------------------------- | ------------------------------------------------------- | ----- |
-| Trusted Certificate Authorities on endpoints | Aggregate Count                                         |       |
+## Data Collection (not in default Microsoft Logs)
+
+| Description                                                  | [Technique](/TonyPhipps/SIEM/wiki/Detection-Techniques) | Notes |
+| ------------------------------------------------------------ | ------------------------------------------------------- | ----- |
+| Trusted Certificate Authorities on endpoints                 | Aggregate Count                                         |       |
+| Running Process without a Parent Process ID                  | Blacklist Alert                                         |       |
+| Running Process With Original File on Disk Deleted           |                                                         |       |
+| System/Hidden Attributes Enabled on Unexpected Files/Folders |                                                         |       |
