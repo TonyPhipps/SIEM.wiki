@@ -23,8 +23,8 @@
 | Abnormal System Access          | Initial Access - Trusted Relationship, Valid Accounts    | [T1199](https://attack.mitre.org/techniques/T1199/), [T1078](https://attack.mitre.org/techniques/T1078/) |
 | Account Sharing                 | Initial Access - Trusted Relationship, Valid Accounts    | [T1199](https://attack.mitre.org/techniques/T1199/), [T1078](https://attack.mitre.org/techniques/T1078/) |
 | Abnormal Service Account Logon  | Initial Access - Trusted Relationship, Valid Accounts    | [T1199](https://attack.mitre.org/techniques/T1199/), [T1078](https://attack.mitre.org/techniques/T1078/) |
-
-
+| Multiple Simultaneous Logon     | Initial Access - Trusted Relationship, Valid Accounts    | [T1199](https://attack.mitre.org/techniques/T1199/), [T1078](https://attack.mitre.org/techniques/T1078/) |
+| Abnormal Account Creation       | Initial Access - Trusted Relationship, Valid Accounts    | [T1199](https://attack.mitre.org/techniques/T1199/), [T1078](https://attack.mitre.org/techniques/T1078/) |
 
 
 
